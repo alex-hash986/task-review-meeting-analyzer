@@ -1,0 +1,38 @@
+# Local configuration and secret references
+.env
+.env.*
+*.env
+!/.env.example
+*реф*
+*Реф*
+*РЕФ*
+*[rR][eE][fF]*
+
+# Local meeting materials
+/Тестовая запись.mp3
+/PEcb10.Результат работы бота в телеграм.png
+
+# Python caches and local tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.vscode/
+.idea/
+
+# Temporary and system files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*~
+tmp/
+temp/
+.DS_Store
+Thumbs.db
+Desktop.ini
